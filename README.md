@@ -9,7 +9,7 @@ The assessment focuses on exploring Code0, understanding its developer experienc
 ## Product Explored
 
 - **Product:** Code0
-- **Exploration Repository:** Excalidraw
+- **Exploration Repository:** [Excalidraw](https://github.com/excalidraw/excalidraw)
 - **Development Environment:** Visual Studio Code
 - **AI Provider:** OpenRouter
 
@@ -17,14 +17,14 @@ The assessment focuses on exploring Code0, understanding its developer experienc
 
 | No. | Document | Description |
 |---|---|---|
-| 1 | Product Experience Report | Documents product exploration, experiments, observations, strengths, and limitations. |
-| 2 | Improvement Opportunities | Identifies 12 potential product improvement opportunities. |
-| 3 | Feature Impact Explorer | Proposes interactive dependency visualization and change impact analysis. |
-| 4 | Test Coverage Gap Analyzer | Proposes an AI-powered feature for identifying potential test coverage gaps. |
-| 5 | Evidence & Confidence Layer | Proposes evidence references and confidence indicators for AI-generated findings. |
-| 6 | Product Requirements Document | Provides detailed requirements, user stories, user flows, wireframes, metrics, and acceptance criteria. |
-| 7 | Prioritization and Roadmap | Explains feature prioritization and the proposed implementation roadmap. |
-| 8 | Code0 Usage Reflection | Describes Code0 usage through four practical experiments. |
+| 1 | [Product Experience Report](01-Product-Experience-Report.md) | Documents product exploration, experiments, observations, strengths, and limitations. |
+| 2 | [Improvement Opportunities](02-Improvement-Opportunities.md) | Identifies 12 potential product improvement opportunities. |
+| 3 | [Feature Impact Explorer](03A-Feature-Impact-Explorer.md) | Proposes interactive dependency visualization and change impact analysis. |
+| 4 | [Test Coverage Gap Analyzer](03B-Test-Coverage-Gap-Analyzer.md) | Proposes an AI-powered feature for identifying potential test coverage gaps. |
+| 5 | [Evidence & Confidence Layer](03C-Evidence-and-Confidence-Layer.md) | Proposes evidence references and confidence indicators for AI-generated findings. |
+| 6 | [Product Requirements Document](04-Product-Requirements-Document.md) | Provides detailed requirements, user stories, user flows, wireframes, metrics, and acceptance criteria. |
+| 7 | [Prioritization and Roadmap](05-Prioritization-and-Roadmap.md) | Explains feature prioritization and the proposed implementation roadmap. |
+| 8 | [Code0 Usage Reflection](06-Code0-Usage-Reflection.md) | Describes Code0 usage through four practical experiments. |
 
 ## Proposed Features
 
@@ -63,22 +63,39 @@ These experiments helped evaluate Code0's usefulness for understanding unfamilia
 
 ## Screenshots and Diagrams
 
-### Screenshots
+The following screenshots document the practical experiments performed using Code0.
 
-The `Screenshots/` directory contains five screenshots documenting the practical exploration of Code0.
+### 1. Code0 Main Interface
 
-- `01-code0-main-interface.png`
-- `02-repository-exploration.png`
-- `03-dependency-analysis.png`
-- `04-change-impact-analysis.png`
-- `05-test-coverage-analysis.png`
+![Code0 Main Interface](Screenshots/01-code0-main-interface.png)
 
-### Diagrams
+### 2. Repository Exploration
 
-The `Diagrams/` directory contains visual documentation for the proposed Feature Impact Explorer:
+![Repository Exploration](Screenshots/02-repository-exploration.png)
 
-- `feature-impact-explorer-user-flow.svg`
-- `feature-impact-explorer-wireframe.svg`
+### 3. Dependency Analysis
+
+![Dependency Analysis](Screenshots/03-dependency-analysis.png)
+
+### 4. Change Impact Analysis
+
+![Change Impact Analysis](Screenshots/04-change-impact-analysis.png)
+
+### 5. Test Coverage Analysis
+
+![Test Coverage Analysis](Screenshots/05-test-coverage-analysis.png)
+
+## Proposed Feature Diagrams
+
+The following diagrams illustrate the proposed Feature Impact Explorer.
+
+### 1. Feature Impact Explorer – User Flow
+
+![Feature Impact Explorer User Flow](Diagrams/feature-impact-explorer-user-flow.svg)
+
+### 2. Feature Impact Explorer – Wireframe
+
+![Feature Impact Explorer Wireframe](Diagrams/feature-impact-explorer-wireframe.svg)
 
 ## Project Structure
 
