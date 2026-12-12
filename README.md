@@ -81,6 +81,10 @@ The following screenshots document the practical experiments performed using Cod
 
 ![Change Impact Analysis](Screenshots/04-change-impact-analysis.png)
 
+### 4b. Change Impact – Related Tests
+
+![Change Impact Related Tests](Screenshots/04b-change-impact-tests.png)
+
 ### 5. Test Coverage Analysis
 
 ![Test Coverage Analysis](Screenshots/05-test-coverage-analysis.png)

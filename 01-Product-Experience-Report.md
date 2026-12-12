@@ -95,7 +95,7 @@ The large output required manual verification of important file references and t
 
 ### Visual Evidence – Dependency Analysis
 
-The following screenshot shows the dependency analysis performed using Code0, including the identified relationships between relevant components and files.
+The following screenshot shows the updated dependency analysis performed using Code0, including the identified relationships between relevant components and files.
 
 ![Code0 Dependency Analysis](Screenshots/03-dependency-analysis.png)
 
@@ -136,9 +136,15 @@ Some conclusions about external consumers and collaboration compatibility were i
 
 ### Visual Evidence – Change Impact Analysis
 
-The screenshot below shows Code0's analysis of the potential impact of modifying `FixedPointBinding`.
+The following screenshots demonstrate the change impact investigation, including the related test files identified during the analysis.
+
+**Change Impact Analysis**
 
 ![Change Impact Analysis](Screenshots/04-change-impact-analysis.png)
+
+**Change Impact – Related Tests**
+
+![Change Impact Related Tests](Screenshots/04b-change-impact-tests.png)
 
 ## 6. Experiment 4 – Test Coverage and Gap Analysis
 
